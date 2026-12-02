@@ -801,7 +801,7 @@ window.PRECOMPUTED_SIMULATION = {
   "weeklyLimited": false,
   "source": {
     "staticBackupProvider": "cloud-dashboard",
-    "staticBackupUpdatedAt": "2026-11-30T20:31:00.469Z",
+    "staticBackupUpdatedAt": "2026-12-02T04:59:50.109Z",
     "newestScenarioDate": "2026-09-03"
   }
 };
